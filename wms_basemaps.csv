@@ -3,7 +3,6 @@ USGS 3DEP Elevation,https://elevation.nationalmap.gov/arcgis/services/3DEPElevat
 USGS 3DEP Elevation Index,https://index.nationalmap.gov/arcgis/services/3DEPElevationIndex/MapServer/WMSServer,USGS,30,0
 USGS Base Map,https://basemap.nationalmap.gov/arcgis/services/USGSTNMBlank/MapServer/WMSServer,USGS,30,0
 USGS Hydrography,https://basemap.nationalmap.gov/arcgis/services/USGSHydroCached/MapServer/WMSServer,USGS,30,0
-USGS Imagery Topo Base Map,https://basemap.nationalmap.gov/arcgis/services/USGSImageryTopo/MapServer/WMSServer,USGS,30,0
 USGS ImageryOnly Base Map,https://basemap.nationalmap.gov/arcgis/services/USGSImageryOnly/MapServer/WMSServer,USGS,30,0
 USGS Shaded Relief,https://basemap.nationalmap.gov/arcgis/services/USGSShadedReliefOnly/MapServer/WMSServer,USGS,30,0
 USGS NAIP Imagery,https://imagery.nationalmap.gov/arcgis/services/USGSNAIPImagery/ImageServer/WMSServer,USGS,30,0
