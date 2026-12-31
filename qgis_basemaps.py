@@ -75,6 +75,9 @@ sources.append(['connections-xyz', 'NASAGIBS.ModisTerraSnowCover', '', '', 'Imag
 sources.append(['connections-xyz', 'NASAGIBS.ModisTerraTrueColorCR', '', '', 'Imagery provided by services from the Global Image', 'https://map1.vis.earthdata.nasa.gov/wmts-webmerc/MODIS_Terra_CorrectedReflectance_TrueColor/default//GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg', '', '30', '0'])
 sources.append(['connections-xyz', 'NASAGIBS.ViirsEarthAtNight2012', '', '', 'Imagery provided by services from the Global Image', 'https://map1.vis.earthdata.nasa.gov/wmts-webmerc/VIIRS_CityLights_2012/default//GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpg', '', '30', '0'])
 sources.append(['connections-xyz', 'NASAGIBS.ViirsTrueColorCR', '', '', 'Imagery provided by services from the Global Image', 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_SNPP_CorrectedReflectance_TrueColor/default//GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg', '', '30', '0'])
+# NIMBO by KERMAP. Contains modified Copernicus Sentinel data 2023. https://qms.nextgis.com/geoservices/9185
+# The separate monthly 10 m and 2.5 m (super-resolution) RGB layers require authentication.
+sources.append(['connections-xyz', 'NIMBO.Sentinel2 (10 m, June 2023)', '', '', '', 'https://prod-data.nimbo.earth/mapcache-free/tms/1.0.0/latest@kermap/{z}/{x}/{-y}.png', '', '18', '0'])
 sources.append(['connections-xyz', 'OPNVKarte', '', '', 'Map memomaps.de CC-BY-SA, map data (C) OpenStreetM', 'https://tileserver.memomaps.de/tilegen/{z}/{x}/{y}.png', '', '30', '0'])
 sources.append(['connections-xyz', 'OneMapSG.Default', '', '', '![](https://docs.onemap.sg/maps/images/oneMap64-01', 'https://maps-a.onemap.sg/v3/Default/{z}/{x}/{y}.png', '', '30', '0'])
 sources.append(['connections-xyz', 'OneMapSG.Grey', '', '', '![](https://docs.onemap.sg/maps/images/oneMap64-01', 'https://maps-a.onemap.sg/v3/Grey/{z}/{x}/{y}.png', '', '30', '0'])
